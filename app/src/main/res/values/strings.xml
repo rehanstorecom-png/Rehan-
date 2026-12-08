@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Inner Space</string>
+    <string name="app_tagline">Everything About My Life, In One Place.</string>
+    <string name="command_center_title">My Life Command Center</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_create_study">Studio</string>
+    <string name="nav_journal_life">Life</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="settings_title">Personalize &amp; Vault</string>
+    <string name="offline_notice">100% Free Local-First Storage • Zero Paid APIs</string>
+</resources>

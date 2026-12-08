@@ -1,0 +1,6 @@
+{
+  "name": "My Inner Space",
+  "description": "Everything About My Life, In One Place. A free, local-first personal life management app with diary, voice notes, planner, reminders, timetable, content creator, study manager, habits, goals, projects, finance, and offline assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
